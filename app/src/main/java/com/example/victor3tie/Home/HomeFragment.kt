@@ -18,6 +18,7 @@ import com.example.victor3tie.pertemuan4.FourthActivity
 import com.example.victor3tie.pertemuan5.FifthActivity
 import com.example.victor3tie.Home.pertemuan9.NinthActivity
 import com.example.victor3tie.Home.pertemuan11.EleventhActivity
+import com.example.victor3tie.Home.pertemuan_13.ThirteenthActivity
 import com.example.victor3tie.Home.photo.PhotoAdapter
 import com.example.victor3tie.data.api.CatFactApiClient
 import com.example.victor3tie.data.api.PhotoApiClient
@@ -74,6 +75,11 @@ class HomeFragment : Fragment() {
 
         binding.btnToEleventh.setOnClickListener {
             val intent = Intent(requireContext(), EleventhActivity::class.java)
+            startActivity(intent)
+        }
+
+        binding.btnToThirteenth.setOnClickListener {
+            val intent = Intent(requireContext(), ThirteenthActivity::class.java)
             startActivity(intent)
         }
 
